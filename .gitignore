@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+*.csv
+temp_print_list.html
+# Keep subject_map.json as it serves as a base db, but if it changes often in a way you don't want to track, uncomment below:
+# subject_map.json
+
+# Environment/Secrets
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Distribution
+build/
+dist/
+*.spec

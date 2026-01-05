@@ -1,0 +1,6 @@
+customtkinter
+pandas
+selenium
+webdriver-manager
+matplotlib
+fpdf
